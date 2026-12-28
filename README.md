@@ -1,111 +1,109 @@
-# 🟢 Hacker Style Font Generator | Cyberpunk Terminal
-
 <div align="center">
 
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](https://github.com/AyhanMansur/dowinb)
-[![Platform](https://img.shields.io/badge/Platform-chrome%20%7C%20firefox%20%7C%20safari-blue)](https://github.com/AyhanMansur/dowinb)
+<img width="1376" height="768" alt="Font Generator · Cyberpunk Terminal" src="https://raw.githubusercontent.com/AyhanMansur/Font-Generator-CyberpunkTerminal/refs/heads/main/termux-font-generator/assets/Screenshot%202026-04-30%20053620.png" />
 
-> **Transform boring text into cool `𝕄𝕒𝕥𝕙𝕖𝕞𝕒𝕥𝕚𝕔𝕒𝕝 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜` Unicode characters.**
-> 🚀 **Zero Dependencies** | 🎨 **Cyberpunk UI** | 📱 **Mobile Optimized**
+<a href="https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=700&lines=Font+Generator+%C2%B7+Cyberpunk+Terminal;Double-Struck+Unicode+Text;Zero+Dependencies+%7C+Pure+Vanilla+JS;Copy+and+paste+anywhere" alt="Typing animation"/>
+</a>
 
-[✨ **Try Live Demo**](https://ayhanmansur.github.io/Font-Generator-CyberpunkTerminal/) | 📖 **Features** | 🛠️ **Installation** | 📜 **License**
+<br/>
+
+[![Status](https://img.shields.io/badge/Status-Active-00FF41?logo=github)](https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-0B0D0E?logo=githubpages)](https://ayhanmansur.github.io/Font-Generator-CyberpunkTerminal/)
+[![Platform](https://img.shields.io/badge/Platform-Chrome%20%7C%20Firefox%20%7C%20Safari-blue)](https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal)
+[![Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen)](https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal)
+[![Star](https://img.shields.io/github/stars/AyhanMansur/Font-Generator-CyberpunkTerminal?style=social)](https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal/)
+[![Fork](https://img.shields.io/github/forks/AyhanMansur/Font-Generator-CyberpunkTerminal?style=social)](https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal/)
 
 </div>
 
 ---
 
-## 📸 Visual Preview
+## 🌟 About
 
-<div align="center">
+**Font Generator · Cyberpunk Terminal** turns plain text into Unicode double-struck characters such as `𝔸𝕓𝟙`, in a green CRT-style terminal UI. It is a **static, client-side web app**: everything runs in the browser, with no API calls, no server, and no install step.
 
-![Terminal Interface](https://raw.githubusercontent.com/AyhanMansur/Font-Generator-CyberpunkTerminal/refs/heads/main/termux-font-generator/assets/Screenshot%202026-04-30%20053620.png)
-*The Cyberpunk Terminal Interface in Action*
+> 💡 **Why this way?** Unicode characters are plain text, so the output pastes into Discord, Steam, Instagram, TikTok and Termux prompts without any extra tooling.
 
-</div>
-
----
-
-## 🧠 What is this?
-
-This is a **client-side web application** that converts standard ASCII text into **Unicode Mathematical Symbols**. Unlike other tools, this project features a **full Cyberpunk/Hacker aesthetic** with:
-
-1.  **Matrix Rain Background:** A real-time HTML5 Canvas animation.
-2.  **CRT Screen Effects:** Scanlines, curvature, and flicker.
-3.  **Typing Animation:** The output "types" itself character by character.
-4.  **Universal Compatibility:** Works on iOS Safari, Android Chrome, and Desktop Browsers.
-
-Perfect for:
--   🐧 **Termux / Linux Users** who want cool profile names.
--   🎮 **Gamers** looking for unique Discord or Steam names.
--   📱 **Social Media** users wanting to stand out on Instagram/TikTok.
--   🎨 **Designers** needing quick Unicode references.
+Good for:
+- 🐧 **Termux / Linux users** who want styled names
+- 🎮 **Gamers** picking Discord or Steam names
+- 📱 **Social media** profiles on Instagram and TikTok
+- 🎨 **Designers** who need quick Unicode references
 
 ---
 
-## ✨ Key Features
+## 🔥 Features
 
-### 🎨 Aesthetic Overload
--   **Neon Green Theme:** Classic Hacker green (`#00ff00`) with glow effects.
--   **Glitch Animations:** Titles and buttons have a cyberpunk glitch effect.
--   **CRT Overlay:** Simulates an old-school monitor with scanlines and flicker.
-
-### ⚡ Performance & UX
--   **Instant Conversion:** No API calls, no server latency. Everything happens in the browser.
--   **Typing Effect:** The output text appears letter-by-letter for a cool "hacking" feel.
--   **Smart Copy:** Uses the modern Clipboard API with a robust fallback for older browsers.
--   **Responsive Design:** Uses `vmin` units to ensure perfect scaling on phones, tablets, and 4K TVs.
-
-### 🌍 Cross-Platform
--   ✅ **iOS Safari:** Fixed clipboard issues specific to iOS.
--   ✅ **Android Chrome:** Optimized for touch screens.
--   ✅ **Desktop:** Keyboard shortcuts and hover effects.
+| | Feature | Details |
+|:-:|---|---|
+| 🌧️ | **Matrix rain** | Canvas background with falling `0` and `1` characters and a fading trail |
+| 📺 | **CRT overlay** | Scanlines, curvature and flicker |
+| ⌨️ | **Typing effect** | Output appears one character at a time |
+| 📋 | **Smart copy** | Clipboard API with a fallback, including iOS |
+| 📱 | **Responsive** | `vmin` units for phones, tablets and large screens |
+| 💚 | **Neon theme** | Classic `#00ff00` green with glow and glitch effects |
+| ⚡ | **Zero dependencies** | Vanilla HTML, CSS and JavaScript only |
 
 ---
 
-## 🚀 Quick Start
+## ⚡ Quick Start
 
-No installation required! This is a static site.
+### Option 1: Use it online
 
-### Option 1: Run Locally (Desktop)
-1.  Clone the repo:
-    ```bash
-    https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal.git
-    ```
-2.  Open `index.html` in your browser.
-3.  Start hacking! 🖥️
+Open the [live demo](https://ayhanmansur.github.io/Font-Generator-CyberpunkTerminal/) and start typing.
 
----
+### Option 2: Run it locally
 
-## 🛠️ Tech Stack
+```bash
+git clone https://github.com/AyhanMansur/Font-Generator-CyberpunkTerminal.git
+cd Font-Generator-CyberpunkTerminal
+```
 
-This project is built with **pure vanilla technologies** to ensure maximum performance and minimal file size.
-
-| Technology | Usage |
-| :--- | :--- |
-| **HTML5** | Semantic structure, Canvas API for Matrix rain. |
-| **CSS3** | Flexbox, Grid, Keyframe animations, Custom Properties. |
-| **JavaScript (ES6)** | DOM manipulation, Unicode mapping, Clipboard API. |
-| **Unicode Standard** | Mathematical Alphanumeric Symbols block. |
+Open `termux-font-generator/index.html` in your browser. No server is needed.
 
 ---
 
-## 🧪 How It Works (Under the Hood)
+## 🧠 How It Works
 
-### 1. The Unicode Mapping
-The core logic maps standard characters to their **Mathematical Double-Struck** Unicode counterparts.
+```mermaid
+flowchart LR
+    I[⌨️ Your text] --> M[🔠 Unicode mapping]
+    M --> T[⚡ Typing effect]
+    T --> O[📋 Output]
+    O --> C[✅ Copy and paste]
+```
 
-| Input | Output | Unicode Code Point |
-| :---: | :---: | :--- |
+### 1️⃣ The Unicode mapping
+
+Each letter and digit is replaced with its double-struck counterpart from the Unicode Mathematical Alphanumeric Symbols block. Characters with no equivalent, such as `@`, pass through unchanged.
+
+| Input | Output | Code point |
+|:---:|:---:|:---|
 | `A` | `𝔸` | `U+1D538` |
 | `b` | `𝕓` | `U+1D553` |
 | `1` | `𝟙` | `U+1D7D9` |
-| `@` | `@` | `U+0040` (No change) |
+| `@` | `@` | `U+0040` (unchanged) |
 
-### 2. The Matrix Rain
-A lightweight HTML5 Canvas script runs in the background. It draws falling characters (`0` and `1`) with a fade effect to create the trail.
+> ⚠️ **Note:** seven double-struck capitals (C, H, N, P, Q, R, Z) are in the Letterlike Symbols block instead: ℂ ℍ ℕ ℙ ℚ ℝ ℤ.
 
-### 3. The Typing Effect
-JavaScript uses `setInterval` to append characters to the output div one by one, simulating a real-time terminal output.
+### 2️⃣ Matrix rain
+
+A lightweight Canvas script runs in the background and draws the falling characters.
+
+### 3️⃣ Typing effect
+
+`setInterval` appends the output to the page one character at a time.
+
+---
+
+## 🧰 Tech Stack
+
+| Technology | Usage |
+|:---|:---|
+| **HTML5** | Semantic structure, Canvas for the matrix rain |
+| **CSS3** | Flexbox, Grid, keyframe animations, custom properties |
+| **JavaScript (ES6)** | DOM updates, Unicode mapping, Clipboard API |
 
 ---
 
@@ -113,11 +111,63 @@ JavaScript uses `setInterval` to append characters to the output div one by one,
 
 ```text
 termux-font-generator/
-├── index.html          # Main HTML structure
-├── style.css           # Cyberpunk styles, CRT effects, animations
-├── script.js           # Logic: Mapping, Matrix Rain, Copy, Typing
-├── README.md           # This file
+├── index.html          # 🧱 Page structure
+├── style.css           # 🎨 Theme, CRT effects, animations
+├── script.js           # ⚙️ Mapping, matrix rain, copy, typing
+├── README.md
 └── assets/
-    ├── preview.gif     # GIF showing the tool in action
-    └── matrix-bg.gif   # GIF of the background animation
-@ AyhanMansur
+    ├── preview.gif     # 🎬 Tool in action
+    └── matrix-bg.gif   # 🌧️ Background animation
+```
+
+---
+
+## 🛠️ Troubleshooting
+
+<details>
+<summary><b>Copy does nothing on iOS</b></summary>
+
+<br/>
+
+Tap the on-screen **Copy** button rather than using Ctrl+C. Load the page over HTTPS or from `file://`.
+
+</details>
+
+<details>
+<summary><b>Some capitals look unconverted</b></summary>
+
+<br/>
+
+Check that the mapping covers the Letterlike Symbols characters listed above.
+
+</details>
+
+<details>
+<summary><b>Animations are slow on an old device</b></summary>
+
+<br/>
+
+Lower the browser zoom or close other tabs. The CRT overlay is the heaviest effect.
+
+</details>
+
+---
+
+## 🤝 Contributing
+
+* Open an **Issue** for bugs or ideas
+* Send a **Pull Request** for fixes
+* Give it a **Star** ⭐ if you find it useful
+
+---
+
+## 📜 License
+
+<!-- FILL: license name and link to LICENSE -->
+
+---
+
+<p align="center">
+  <b>Made with 💚 by Ayhan Mansur</b><br/>
+  <sub>No server, no install, just text and a little hacking ✨</sub>
+</p>
